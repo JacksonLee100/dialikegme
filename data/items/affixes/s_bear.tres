@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_ogtab"]
+
+[resource]
+script = ExtResource("1_ogtab")
+id = &"s_bear"
+affix_type = 1
+name_text = "巨熊之力"
+stat_text = "+{0} 力量"
+min_val = 2
+max_val = 15

@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="UniqueItemResource" load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_ha5ki"]
+[ext_resource type="PackedScene" path="res://art/models/armor/scrap_hazmat.tscn" id="2_3bk6p"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_25xlc"]
+[ext_resource type="Script" path="res://resources/unique_item_resource.gd" id="4_l70mw"]
+
+[sub_resource type="Resource" id="Resource_q0fj8"]
+script = ExtResource("1_ha5ki")
+stat = 12
+value = 15
+
+[sub_resource type="Resource" id="Resource_s1pit"]
+script = ExtResource("3_25xlc")
+id = &"scrap_hazmat"
+item_name = "缝补防化服"
+slot = 3
+grid_size = Vector2i(2, 3)
+armor_range = Vector2i(8, 16)
+traits = PackedStringArray()
+implicit_stats = Array[ExtResource("1_ha5ki")]([SubResource("Resource_q0fj8")])
+model_scene = ExtResource("2_3bk6p")
+lay_flat_on_ground = true
+wearable_visual = true
+
+[sub_resource type="Resource" id="Resource_mxi3m"]
+script = ExtResource("1_ha5ki")
+stat = 7
+value = 120
+
+[sub_resource type="Resource" id="Resource_ponvi"]
+script = ExtResource("1_ha5ki")
+stat = 12
+value = 45
+
+[sub_resource type="Resource" id="Resource_oatqe"]
+script = ExtResource("1_ha5ki")
+stat = 4
+value = 60
+
+[sub_resource type="Resource" id="Resource_umypd"]
+script = ExtResource("1_ha5ki")
+stat = 2
+value = 10
+
+[resource]
+script = ExtResource("4_l70mw")
+id = &"u_ash_saint_suit"
+unique_name = "灰烬圣徒防化服"
+base = SubResource("Resource_s1pit")
+required_level = 2
+fixed_stats = Array[ExtResource("1_ha5ki")]([SubResource("Resource_mxi3m"), SubResource("Resource_ponvi"), SubResource("Resource_oatqe"), SubResource("Resource_umypd")])
+special_tags = PackedStringArray("RADIATION_AURA")
+flavor_text = "他们在辐射雨中祈祷，从未摘下面罩。"

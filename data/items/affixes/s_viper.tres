@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_htumc"]
+
+[resource]
+script = ExtResource("1_htumc")
+id = &"s_viper"
+affix_type = 1
+name_text = "毒蛇之敏"
+stat_text = "+{0} 敏捷"
+stat = 1
+min_val = 2
+max_val = 15

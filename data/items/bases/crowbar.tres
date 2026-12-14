@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_hdoob"]
+[ext_resource type="PackedScene" path="res://art/models/weapons/crowbar.tscn" id="2_ehdde"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_d0c70"]
+
+[resource]
+script = ExtResource("3_d0c70")
+id = &"crowbar"
+item_name = "撬棍"
+grid_size = Vector2i(1, 3)
+damage_range = Vector2i(4, 9)
+drop_weight = 12
+weapon_class = 1
+attack_speed = 1.6
+traits = PackedStringArray()
+model_scene = ExtResource("2_ehdde")

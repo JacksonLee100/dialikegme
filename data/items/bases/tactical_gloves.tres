@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_ro6w4"]
+[ext_resource type="PackedScene" path="res://art/models/armor/gloves.tscn" id="2_7q1s0"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_0dvj3"]
+
+[resource]
+script = ExtResource("3_0dvj3")
+id = &"tactical_gloves"
+item_name = "战术手套"
+slot = 4
+grid_size = Vector2i(2, 2)
+armor_range = Vector2i(2, 5)
+drop_weight = 9
+traits = PackedStringArray()
+model_scene = ExtResource("2_7q1s0")

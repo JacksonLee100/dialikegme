@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://art/shaders/wet_concrete.gdshader" id="1_dagka"]
+[ext_resource type="Texture2D" path="res://art/textures/grunge_noise.tres" id="2_5k3rh"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_dagka")
+shader_parameter/noise_tex = ExtResource("2_5k3rh")
+shader_parameter/concrete_dark = null
+shader_parameter/concrete_light = null
+shader_parameter/stain_color = null
+shader_parameter/tile_size = null
+shader_parameter/wetness = null

@@ -1,0 +1,151 @@
+[gd_scene load_steps=23 format=3]
+
+[ext_resource type="Material" path="res://art/materials/hazmat_yellow.tres" id="1_kddyf"]
+[ext_resource type="Material" path="res://art/materials/rubber_black.tres" id="2_t3yqv"]
+[ext_resource type="Material" path="res://art/materials/webbing_olive.tres" id="3_6atg1"]
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="4_1hpb4"]
+[ext_resource type="Material" path="res://art/materials/heavy_rust.tres" id="5_bqxja"]
+[ext_resource type="Material" path="res://art/materials/duct_tape.tres" id="6_e225f"]
+[ext_resource type="Material" path="res://art/materials/leather_brown.tres" id="7_g1cpk"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_o3yiq"]
+top_radius = 0.36
+bottom_radius = 0.32
+height = 0.72
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vgr3l"]
+top_radius = 0.32
+bottom_radius = 0.3
+height = 0.4
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_es2ki"]
+top_radius = 0.12
+bottom_radius = 0.11
+height = 0.55
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3nbbb"]
+top_radius = 0.12
+bottom_radius = 0.11
+height = 0.55
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_1kbw1"]
+size = Vector3(0.14, 0.12, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5wgtu"]
+size = Vector3(0.06, 0.8, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_afdgh"]
+size = Vector3(0.06, 0.8, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_b54lb"]
+size = Vector3(0.24, 0.06, 0.28)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dti3d"]
+size = Vector3(0.18, 0.05, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_s22hj"]
+size = Vector3(0.16, 0.05, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_q5653"]
+size = Vector3(0.13, 0.07, 0.01)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hljcm"]
+size = Vector3(0.1, 0.06, 0.01)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qcefh"]
+size = Vector3(0.12, 0.12, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_apscd"]
+size = Vector3(0.12, 0.12, 0.07)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1jupr"]
+top_radius = 0.33
+bottom_radius = 0.33
+height = 0.06
+radial_segments = 14
+rings = 1
+
+[node name="ScrapHazmat" type="Node3D"]
+
+[node name="Torso" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.8, 0, 1.08, 0)
+material_override = ExtResource("1_kddyf")
+mesh = SubResource("CylinderMesh_o3yiq")
+
+[node name="Hips" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.8, 0, 0.62, 0)
+material_override = ExtResource("1_kddyf")
+mesh = SubResource("CylinderMesh_vgr3l")
+
+[node name="LegL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.32, 0)
+material_override = ExtResource("1_kddyf")
+mesh = SubResource("CylinderMesh_es2ki")
+
+[node name="LegR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.32, 0)
+material_override = ExtResource("1_kddyf")
+mesh = SubResource("CylinderMesh_3nbbb")
+
+[node name="KneePatchL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.36, -0.115)
+material_override = ExtResource("2_t3yqv")
+mesh = SubResource("BoxMesh_1kbw1")
+
+[node name="StrapA" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.88294756, -0.46947157, 0, 0.46947157, 0.88294756, 0, 0, 0, 1, 0, 1.05, -0.3)
+material_override = ExtResource("3_6atg1")
+mesh = SubResource("BoxMesh_5wgtu")
+
+[node name="StrapB" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.88294756, 0.46947157, 0, -0.46947157, 0.88294756, 0, 0, 0, 1, 0, 1.05, -0.3)
+material_override = ExtResource("3_6atg1")
+mesh = SubResource("BoxMesh_afdgh")
+
+[node name="ScrapPlateR" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.92718387, 0.37460658, 0, -0.37460658, 0.92718387, 0, 0, 0, 1, 0.38, 1.43, 0)
+material_override = ExtResource("4_1hpb4")
+mesh = SubResource("BoxMesh_b54lb")
+
+[node name="ScrapPlateR2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0, 1, 0.43, 1.36, 0)
+material_override = ExtResource("5_bqxja")
+mesh = SubResource("BoxMesh_dti3d")
+
+[node name="ScrapPlateL" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.95105654, -0.309017, 0, 0.309017, 0.95105654, 0, 0, 0, 1, -0.36, 1.42, 0)
+material_override = ExtResource("4_1hpb4")
+mesh = SubResource("BoxMesh_s22hj")
+
+[node name="TapeA" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.9781476, -0.2079117, 0, 0.2079117, 0.9781476, 0, 0, 0, 1, 0.12, 1.22, -0.29)
+material_override = ExtResource("6_e225f")
+mesh = SubResource("BoxMesh_q5653")
+
+[node name="TapeB" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.99026805, 0.1391731, 0, -0.1391731, 0.99026805, 0, 0, 0, 1, -0.15, 0.9, -0.28)
+material_override = ExtResource("6_e225f")
+mesh = SubResource("BoxMesh_hljcm")
+
+[node name="PouchL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.76, -0.27)
+material_override = ExtResource("7_g1cpk")
+mesh = SubResource("BoxMesh_qcefh")
+
+[node name="PouchR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.76, -0.27)
+material_override = ExtResource("7_g1cpk")
+mesh = SubResource("BoxMesh_apscd")
+
+[node name="Belt" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.8, 0, 0.82, 0)
+material_override = ExtResource("3_6atg1")
+mesh = SubResource("CylinderMesh_1jupr")

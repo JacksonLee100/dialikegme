@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/character_stats.gd" id="1_u3coo"]
+
+[resource]
+script = ExtResource("1_u3coo")
+display_name = "废土机械师"
+strength = 20
+dexterity = 20
+vitality = 25
+energy = 15
+base_life = 70.0
+life_regen = 1.5
+energy_regen = 3.0
+crit_chance = 0.06
+min_damage = 1.0
+max_damage = 3.0
+attack_speed = 1.4
+attack_range = 1.5
+move_speed = 6.0
+magic_find = 60.0

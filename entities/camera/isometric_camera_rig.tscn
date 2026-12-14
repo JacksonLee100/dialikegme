@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://entities/camera/isometric_camera_rig.gd" id="1_rig"]
+
+[node name="IsometricCameraRig" type="Node3D"]
+physics_interpolation_mode = 2
+script = ExtResource("1_rig")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="."]
+collision_mask = 0
+spring_length = 16.0
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
+current = true
+fov = 42.0
+far = 200.0

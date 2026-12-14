@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://art/shaders/cloth_grime.gdshader" id="1_vdaxx"]
+[ext_resource type="Texture2D" path="res://art/textures/grunge_noise.tres" id="2_ejyy4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vdaxx")
+shader_parameter/cloth_color = null
+shader_parameter/grime_color = null
+shader_parameter/grime_amount = 0.55
+shader_parameter/noise_scale = null
+shader_parameter/noise_tex = ExtResource("2_ejyy4")

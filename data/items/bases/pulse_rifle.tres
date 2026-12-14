@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_hkg62"]
+[ext_resource type="PackedScene" path="res://art/models/weapons/pulse_rifle.tscn" id="2_lb2kb"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_pv3b0"]
+
+[resource]
+script = ExtResource("3_pv3b0")
+id = &"pulse_rifle"
+item_name = "旧世界脉冲枪"
+grid_size = Vector2i(2, 4)
+quality_level = 8
+damage_range = Vector2i(9, 19)
+drop_weight = 5
+weapon_class = 2
+attack_speed = 1.35
+attack_range = 11.0
+projectile_speed = 36.0
+projectile_color = Color(0, 0.9, 1, 1)
+traits = PackedStringArray("EMP_CHAIN")
+model_scene = ExtResource("2_lb2kb")

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_kuklv"]
+[ext_resource type="PackedScene" path="res://art/models/armor/gas_mask_hood.tscn" id="2_5mm3p"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_s0kl4"]
+
+[sub_resource type="Resource" id="Resource_gx3h8"]
+script = ExtResource("1_kuklv")
+stat = 12
+value = 10
+
+[resource]
+script = ExtResource("3_s0kl4")
+id = &"gas_mask_hood"
+item_name = "防毒面具兜帽"
+slot = 2
+grid_size = Vector2i(2, 2)
+armor_range = Vector2i(3, 7)
+traits = PackedStringArray()
+implicit_stats = Array[ExtResource("1_kuklv")]([SubResource("Resource_gx3h8")])
+model_scene = ExtResource("2_5mm3p")
+lay_flat_on_ground = true
+wearable_visual = true

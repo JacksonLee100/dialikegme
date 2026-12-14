@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_rxwvk"]
+[ext_resource type="PackedScene" path="res://art/models/armor/riot_helmet.tscn" id="2_smmk5"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_mnu06"]
+
+[resource]
+script = ExtResource("3_mnu06")
+id = &"riot_helmet"
+item_name = "防暴战斗头盔"
+slot = 2
+grid_size = Vector2i(2, 2)
+quality_level = 4
+armor_range = Vector2i(10, 16)
+drop_weight = 7
+traits = PackedStringArray()
+model_scene = ExtResource("2_smmk5")
+lay_flat_on_ground = true
+wearable_visual = true

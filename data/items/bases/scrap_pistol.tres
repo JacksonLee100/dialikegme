@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_7tt8j"]
+[ext_resource type="PackedScene" path="res://art/models/weapons/scrap_pistol.tscn" id="2_d3gkb"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_0no8p"]
+
+[resource]
+script = ExtResource("3_0no8p")
+id = &"scrap_pistol"
+item_name = "拼装手枪"
+grid_size = Vector2i(1, 2)
+quality_level = 2
+damage_range = Vector2i(3, 8)
+weapon_class = 2
+attack_speed = 2.1
+attack_range = 9.0
+projectile_speed = 32.0
+projectile_color = Color(1, 0.7, 0.3, 1)
+traits = PackedStringArray()
+model_scene = ExtResource("2_d3gkb")

@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3]
+
+[sub_resource type="BoxMesh" id="Mesh_blade"]
+size = Vector3(0.12, 0.04, 0.9)
+
+[sub_resource type="BoxMesh" id="Mesh_guard"]
+size = Vector3(0.32, 0.06, 0.06)
+
+[sub_resource type="CylinderMesh" id="Mesh_grip"]
+top_radius = 0.035
+bottom_radius = 0.035
+height = 0.3
+
+[node name="WeaponModel" type="Node3D"]
+
+[node name="Blade" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.25)
+mesh = SubResource("Mesh_blade")
+
+[node name="Guard" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.22)
+mesh = SubResource("Mesh_guard")
+
+[node name="Grip" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0.4)
+mesh = SubResource("Mesh_grip")

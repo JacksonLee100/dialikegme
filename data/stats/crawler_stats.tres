@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/character_stats.gd" id="1_kxfhi"]
+
+[resource]
+script = ExtResource("1_kxfhi")
+display_name = "下水道变异爬虫"
+strength = 5
+vitality = 5
+base_life = 24.0
+armor = 3.0
+crit_chance = 0.03
+attack_speed = 1.1
+attack_range = 1.4
+move_speed = 4.6
+radiation_ratio = 0.3

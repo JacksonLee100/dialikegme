@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://entities/enemy/enemy.tscn" id="1_enemy"]
+[ext_resource type="Resource" path="res://data/stats/mutant_stats.tres" id="2_stats"]
+[ext_resource type="PackedScene" path="res://art/models/enemies/sewage_mutant.tscn" id="3_model"]
+
+[node name="SewageMutant" instance=ExtResource("1_enemy")]
+stats = ExtResource("2_stats")
+model_scene = ExtResource("3_model")
+display_name = "辐射管道行尸"
+body_radius = 0.5
+body_height = 2.0
+detection_radius = 8.0

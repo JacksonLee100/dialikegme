@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_drxa5"]
+[ext_resource type="PackedScene" path="res://art/models/trinkets/tactical_chip.tscn" id="2_16c0f"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_x440c"]
+
+[resource]
+script = ExtResource("3_x440c")
+id = &"tactical_chip"
+item_name = "战术芯片"
+slot = 8
+quality_level = 2
+drop_weight = 6
+traits = PackedStringArray()
+model_scene = ExtResource("2_16c0f")

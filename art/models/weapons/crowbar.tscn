@@ -1,0 +1,55 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Material" path="res://art/materials/heavy_rust.tres" id="1_8t83o"]
+[ext_resource type="Material" path="res://art/materials/worn_steel.tres" id="2_jki0j"]
+[ext_resource type="Material" path="res://art/materials/duct_tape.tres" id="3_a8us2"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vr431"]
+top_radius = 0.022
+bottom_radius = 0.022
+height = 0.95
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_gkngx"]
+size = Vector3(0.04, 0.04, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ly7xe"]
+size = Vector3(0.05, 0.02, 0.1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5sm2r"]
+top_radius = 0.032
+bottom_radius = 0.032
+height = 0.22
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_hb5wl"]
+size = Vector3(0.05, 0.02, 0.08)
+
+[node name="Crowbar" type="Node3D"]
+
+[node name="Shaft" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -0.42)
+material_override = ExtResource("1_8t83o")
+mesh = SubResource("CylinderMesh_vr431")
+
+[node name="Hook" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0, 0.07, -0.92)
+material_override = ExtResource("1_8t83o")
+mesh = SubResource("BoxMesh_gkngx")
+
+[node name="Tip" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848077, 0, -0.9848077, 0.17364822, 0, 0.15, -0.99)
+material_override = ExtResource("2_jki0j")
+mesh = SubResource("BoxMesh_ly7xe")
+
+[node name="Grip" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+material_override = ExtResource("3_a8us2")
+mesh = SubResource("CylinderMesh_5sm2r")
+
+[node name="Claw" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.90630776, -0.42261827, 0, 0.42261827, 0.90630776, 0, -0.02, 0.1)
+material_override = ExtResource("2_jki0j")
+mesh = SubResource("BoxMesh_hb5wl")

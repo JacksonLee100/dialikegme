@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/character_stats.gd" id="1_3ee44"]
+
+[resource]
+script = ExtResource("1_3ee44")
+display_name = "清道夫-IV型"
+level = 5
+strength = 40
+vitality = 60
+base_life = 420.0
+armor = 70.0
+radiation_resist = 30.0
+crit_chance = 0.08
+min_damage = 14.0
+max_damage = 26.0
+attack_speed = 0.5
+attack_range = 2.9
+move_speed = 2.4
+radiation_ratio = 0.35

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_gk8xk"]
+[ext_resource type="PackedScene" path="res://art/models/armor/riot_exo.tscn" id="2_8giry"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_ckbxb"]
+
+[sub_resource type="Resource" id="Resource_axl0f"]
+script = ExtResource("1_gk8xk")
+value = 8
+
+[resource]
+script = ExtResource("3_ckbxb")
+id = &"riot_exo"
+item_name = "军用防暴外骨骼"
+slot = 3
+grid_size = Vector2i(2, 3)
+quality_level = 4
+armor_range = Vector2i(24, 40)
+drop_weight = 7
+traits = PackedStringArray()
+implicit_stats = Array[ExtResource("1_gk8xk")]([SubResource("Resource_axl0f")])
+model_scene = ExtResource("2_8giry")
+lay_flat_on_ground = true
+wearable_visual = true

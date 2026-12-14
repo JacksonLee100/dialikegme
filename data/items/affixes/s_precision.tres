@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_xlpqm"]
+
+[resource]
+script = ExtResource("1_xlpqm")
+id = &"s_precision"
+affix_type = 1
+name_text = "鹰眼之准"
+stat_text = "+{0}% 暴击几率"
+stat = 13
+min_val = 3
+max_val = 12
+allowed_slots = 401

@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="UniqueItemResource" load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_lbhyo"]
+[ext_resource type="PackedScene" path="res://art/models/armor/relic_exo.tscn" id="2_onufs"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_p2ikb"]
+[ext_resource type="Script" path="res://resources/unique_item_resource.gd" id="4_vd41s"]
+
+[sub_resource type="Resource" id="Resource_4jx0i"]
+script = ExtResource("1_lbhyo")
+stat = 5
+value = 25
+
+[sub_resource type="Resource" id="Resource_f18ah"]
+script = ExtResource("1_lbhyo")
+stat = 12
+value = 10
+
+[sub_resource type="Resource" id="Resource_2kgc7"]
+script = ExtResource("3_p2ikb")
+id = &"relic_exo"
+item_name = "旧世界圣盾动力甲"
+slot = 3
+grid_size = Vector2i(2, 3)
+quality_level = 8
+armor_range = Vector2i(42, 64)
+drop_weight = 4
+traits = PackedStringArray()
+implicit_stats = Array[ExtResource("1_lbhyo")]([SubResource("Resource_4jx0i"), SubResource("Resource_f18ah")])
+model_scene = ExtResource("2_onufs")
+lay_flat_on_ground = true
+wearable_visual = true
+
+[sub_resource type="Resource" id="Resource_0jwpd"]
+script = ExtResource("1_lbhyo")
+stat = 7
+value = 90
+
+[sub_resource type="Resource" id="Resource_3pwa1"]
+script = ExtResource("1_lbhyo")
+stat = 4
+value = 80
+
+[sub_resource type="Resource" id="Resource_82qsy"]
+script = ExtResource("1_lbhyo")
+stat = 12
+value = 30
+
+[sub_resource type="Resource" id="Resource_4ufuh"]
+script = ExtResource("1_lbhyo")
+stat = 14
+value = 4
+
+[resource]
+script = ExtResource("4_vd41s")
+id = &"u_last_vigil"
+unique_name = "圣盾·最后的守望"
+base = SubResource("Resource_2kgc7")
+required_level = 6
+fixed_stats = Array[ExtResource("1_lbhyo")]([SubResource("Resource_0jwpd"), SubResource("Resource_3pwa1"), SubResource("Resource_82qsy"), SubResource("Resource_4ufuh")])
+special_tags = PackedStringArray("ON_HIT_EMP_NOVA")
+flavor_text = "护盾发生器仍记得它守护过的城市。"

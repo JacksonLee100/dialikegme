@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://art/shaders/acid_liquid.gdshader" id="1_wjw10"]
+[ext_resource type="Texture2D" path="res://art/textures/grunge_noise.tres" id="2_e735u"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wjw10")
+shader_parameter/acid_color = null
+shader_parameter/flow_speed = null
+shader_parameter/noise_tex = ExtResource("2_e735u")

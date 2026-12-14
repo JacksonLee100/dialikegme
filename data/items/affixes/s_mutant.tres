@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_nk81j"]
+
+[resource]
+script = ExtResource("1_nk81j")
+id = &"s_mutant"
+affix_type = 1
+name_text = "变异者之躯"
+stat_text = "+{0} 体力"
+stat = 2
+min_val = 2
+max_val = 15

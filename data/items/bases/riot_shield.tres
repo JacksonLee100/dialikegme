@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_7nn2t"]
+[ext_resource type="PackedScene" path="res://art/models/weapons/riot_shield.tscn" id="2_sk7b2"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_1jvla"]
+
+[resource]
+script = ExtResource("3_1jvla")
+id = &"riot_shield"
+item_name = "防暴盾"
+slot = 1
+grid_size = Vector2i(2, 3)
+quality_level = 2
+armor_range = Vector2i(12, 20)
+drop_weight = 7
+traits = PackedStringArray()
+model_scene = ExtResource("2_sk7b2")
+lay_flat_on_ground = true
+wearable_visual = true

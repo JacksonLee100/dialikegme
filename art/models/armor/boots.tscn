@@ -1,0 +1,79 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Material" path="res://art/materials/leather_brown.tres" id="1_l2lua"]
+[ext_resource type="Material" path="res://art/materials/rubber_black.tres" id="2_7r4ht"]
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="3_o6aj1"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yrmou"]
+size = Vector3(0.12, 0.1, 0.26)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tayp5"]
+size = Vector3(0.13, 0.03, 0.28)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dfbci"]
+top_radius = 0.065
+bottom_radius = 0.07
+height = 0.22
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_r3vwy"]
+size = Vector3(0.125, 0.05, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_30gid"]
+size = Vector3(0.12, 0.1, 0.26)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0bjtt"]
+size = Vector3(0.13, 0.03, 0.28)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nr4a6"]
+top_radius = 0.065
+bottom_radius = 0.07
+height = 0.22
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_s046v"]
+size = Vector3(0.125, 0.05, 0.06)
+
+[node name="CombatBoots" type="Node3D"]
+
+[node name="Foot-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.05, -0.04)
+material_override = ExtResource("1_l2lua")
+mesh = SubResource("BoxMesh_yrmou")
+
+[node name="Sole-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.015, -0.04)
+material_override = ExtResource("2_7r4ht")
+mesh = SubResource("BoxMesh_tayp5")
+
+[node name="Shaft-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.18, 0.04)
+material_override = ExtResource("1_l2lua")
+mesh = SubResource("CylinderMesh_dfbci")
+
+[node name="Toecap-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.06, -0.16)
+material_override = ExtResource("3_o6aj1")
+mesh = SubResource("BoxMesh_r3vwy")
+
+[node name="Foot1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.05, -0.04)
+material_override = ExtResource("1_l2lua")
+mesh = SubResource("BoxMesh_30gid")
+
+[node name="Sole1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.015, -0.04)
+material_override = ExtResource("2_7r4ht")
+mesh = SubResource("BoxMesh_0bjtt")
+
+[node name="Shaft1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.18, 0.04)
+material_override = ExtResource("1_l2lua")
+mesh = SubResource("CylinderMesh_nr4a6")
+
+[node name="Toecap1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.06, -0.16)
+material_override = ExtResource("3_o6aj1")
+mesh = SubResource("BoxMesh_s046v")

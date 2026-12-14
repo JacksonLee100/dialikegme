@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_ptce1"]
+
+[resource]
+script = ExtResource("1_ptce1")
+id = &"p_irradiated"
+name_text = "辐射的"
+stat_text = "附加 {0} 点辐射伤害"
+stat = 10
+min_val = 3
+max_val = 14
+required_level = 3
+allowed_slots = 385

@@ -1,0 +1,61 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Material" path="res://art/materials/thermite_glow.tres" id="1_f655a"]
+[ext_resource type="Material" path="res://art/materials/rubber_black.tres" id="2_27sa4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_45x5f"]
+size = Vector3(0.12, 0.05, 0.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5m6bk"]
+size = Vector3(0.12, 0.05, 0.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k3d7f"]
+size = Vector3(0.12, 0.05, 0.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0il0h"]
+size = Vector3(0.12, 0.05, 0.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qxr25"]
+size = Vector3(0.12, 0.05, 0.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_26p0n"]
+size = Vector3(0.4, 0.03, 0.35)
+
+[node name="EmberPile" type="Node3D"]
+
+[node name="Ember0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.99026805, -0.1391731, 0, 0.1391731, 0.99026805, 0, 0, 0, 1, 0.12, 0.03, 0)
+material_override = ExtResource("1_f655a")
+mesh = SubResource("BoxMesh_45x5f")
+
+[node name="Ember1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.2648956, -0.03722865, 0.9635582, 0.1391731, 0.99026805, 0, -0.9541809, 0.13410139, 0.26749888, 0.032099858, 0.03, 0.09635582)
+material_override = ExtResource("1_f655a")
+mesh = SubResource("BoxMesh_5m6bk")
+
+[node name="Ember2" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.8485495, 0.11925586, 0.51550144, 0.1391731, 0.99026805, 0, -0.51048464, 0.071743935, -0.8568887, -0.10282665, 0.03, 0.05155014)
+material_override = ExtResource("1_f655a")
+mesh = SubResource("BoxMesh_k3d7f")
+
+[node name="Ember3" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.71886766, 0.10103027, -0.6877661, 0.1391731, 0.99026805, 0, 0.6810728, -0.09571854, -0.7259324, -0.087111875, 0.03, -0.068776615)
+material_override = ExtResource("1_f655a")
+mesh = SubResource("BoxMesh_0il0h")
+
+[node name="Ember4" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.46395692, -0.065204896, -0.88345474, 0.1391731, 0.99026805, 0, 0.874857, -0.12295314, 0.4685165, 0.056222, 0.03, -0.08834547)
+material_override = ExtResource("1_f655a")
+mesh = SubResource("BoxMesh_qxr25")
+
+[node name="Ash" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+material_override = ExtResource("2_27sa4")
+mesh = SubResource("BoxMesh_26p0n")
+
+[node name="EmberLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+light_color = Color(1, 0.54901963, 0.14117648, 1)
+light_energy = 1.4
+light_volumetric_fog_energy = 0.5
+omni_range = 3.5

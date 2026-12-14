@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_5pt12"]
+
+[resource]
+script = ExtResource("1_5pt12")
+id = &"s_leech"
+affix_type = 1
+name_text = "吸血者之牙"
+stat_text = "{0}% 生命偷取"
+stat = 14
+min_val = 3
+max_val = 8
+required_level = 2
+allowed_slots = 129

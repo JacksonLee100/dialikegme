@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_n77fv"]
+[ext_resource type="PackedScene" path="res://art/models/trinkets/rad_ring.tscn" id="2_ursnm"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_mu4c2"]
+
+[resource]
+script = ExtResource("3_mu4c2")
+id = &"rad_ring"
+item_name = "辐射指环"
+slot = 7
+drop_weight = 6
+traits = PackedStringArray()
+model_scene = ExtResource("2_ursnm")

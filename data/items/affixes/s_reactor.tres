@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_553yt"]
+
+[resource]
+script = ExtResource("1_553yt")
+id = &"s_reactor"
+affix_type = 1
+name_text = "反应堆之能"
+stat_text = "+{0} 能量"
+stat = 3
+min_val = 2
+max_val = 15
+allowed_slots = 396

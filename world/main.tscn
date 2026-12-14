@@ -1,0 +1,84 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://world/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://world/level_builder.gd" id="2_level"]
+[ext_resource type="PackedScene" path="res://entities/player/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://entities/camera/isometric_camera_rig.tscn" id="4_rig"]
+[ext_resource type="Script" path="res://world/enemy_spawner.gd" id="5_spawner"]
+[ext_resource type="PackedScene" path="res://entities/enemy/enemy.tscn" id="6_ghoul"]
+[ext_resource type="PackedScene" path="res://entities/enemy/mutant.tscn" id="7_mutant"]
+[ext_resource type="PackedScene" path="res://entities/enemy/mech.tscn" id="12_mech"]
+[ext_resource type="Script" path="res://world/loot_spawner.gd" id="8_loot"]
+[ext_resource type="PackedScene" path="res://entities/loot/world_loot.tscn" id="9_world_loot"]
+[ext_resource type="Script" path="res://world/damage_numbers.gd" id="10_dmg"]
+[ext_resource type="PackedScene" path="res://ui/hud.tscn" id="11_hud"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.015, 0.02, 0.02, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.3, 0.37, 0.45, 1)
+ambient_light_energy = 0.45
+tonemap_mode = 3
+tonemap_white = 6.0
+ssr_enabled = true
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 0.9
+glow_bloom = 0.08
+glow_hdr_threshold = 0.85
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.03
+volumetric_fog_albedo = Color(0.55, 0.63, 0.72, 1)
+volumetric_fog_emission = Color(0.01, 0.014, 0.02, 1)
+volumetric_fog_length = 48.0
+adjustment_enabled = true
+adjustment_contrast = 1.08
+adjustment_saturation = 0.85
+
+[sub_resource type="NavigationMesh" id="NavMesh"]
+geometry_parsed_geometry_type = 1
+geometry_collision_mask = 17
+cell_size = 0.25
+cell_height = 0.25
+agent_height = 1.75
+agent_radius = 0.5
+agent_max_climb = 0.25
+agent_max_slope = 40.0
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="MoonLight" type="DirectionalLight3D" parent="."]
+light_color = Color(0.55, 0.65, 0.8, 1)
+light_energy = 0.35
+light_volumetric_fog_energy = 0.4
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavMesh")
+script = ExtResource("2_level")
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+
+[node name="IsometricCameraRig" parent="." node_paths=PackedStringArray("target") instance=ExtResource("4_rig")]
+target = NodePath("../Player")
+
+[node name="EnemySpawner" type="Node3D" parent="."]
+script = ExtResource("5_spawner")
+crawler_scene = ExtResource("6_ghoul")
+mutant_scene = ExtResource("7_mutant")
+mech_scene = ExtResource("12_mech")
+
+[node name="LootSpawner" type="Node3D" parent="."]
+script = ExtResource("8_loot")
+world_loot_scene = ExtResource("9_world_loot")
+
+[node name="DamageNumbers" type="Node3D" parent="."]
+script = ExtResource("10_dmg")
+
+[node name="HUD" parent="." instance=ExtResource("11_hud")]

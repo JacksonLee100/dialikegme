@@ -1,0 +1,134 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Material" path="res://art/materials/leather_brown.tres" id="1_e06hb"]
+[ext_resource type="Material" path="res://art/materials/brass.tres" id="2_txn3b"]
+[ext_resource type="Material" path="res://art/materials/worn_steel.tres" id="3_6svyd"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_2yhav"]
+inner_radius = 0.16
+outer_radius = 0.2
+rings = 16
+ring_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_wvbrr"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vxesh"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_qbg2i"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dgroy"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_acg7u"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_04gs2"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0kp4s"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_eydu5"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_t2560"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_f4hq5"]
+size = Vector3(0.06, 0.04, 0.02)
+
+[node name="AmmoBelt" type="Node3D"]
+
+[node name="Belt" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.4, 0, 0, 0, 0.75, 0, 0.03, 0)
+material_override = ExtResource("1_e06hb")
+mesh = SubResource("TorusMesh_2yhav")
+
+[node name="Round0" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16454482, 0.05, -0.07)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_wvbrr")
+
+[node name="Round1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13435028, 0.05, -0.09899495)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_vxesh")
+
+[node name="Round2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.095, 0.05, -0.12124356)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_qbg2i")
+
+[node name="Round3" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04917562, 0.05, -0.13522962)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_dgroy")
+
+[node name="Round4" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, -0.14)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_acg7u")
+
+[node name="Round5" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04917562, 0.05, -0.13522962)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_04gs2")
+
+[node name="Round6" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.095, 0.05, -0.12124356)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_0kp4s")
+
+[node name="Round7" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13435028, 0.05, -0.09899495)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_eydu5")
+
+[node name="Round8" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16454482, 0.05, -0.07)
+material_override = ExtResource("2_txn3b")
+mesh = SubResource("CylinderMesh_t2560")
+
+[node name="Buckle" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0.15)
+material_override = ExtResource("3_6svyd")
+mesh = SubResource("BoxMesh_f4hq5")

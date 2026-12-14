@@ -1,0 +1,64 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="1_x274j"]
+[ext_resource type="Material" path="res://art/materials/heavy_rust.tres" id="2_i546f"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_mc4j4"]
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.9
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ee1l4"]
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.9
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_gnqnh"]
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.9
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_i6hgs"]
+top_radius = 0.022
+bottom_radius = 0.022
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nrs51"]
+top_radius = 0.018
+bottom_radius = 0.018
+radial_segments = 14
+rings = 1
+
+[node name="Railing" type="Node3D"]
+
+[node name="Post0" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.45, 0)
+material_override = ExtResource("1_x274j")
+mesh = SubResource("CylinderMesh_mc4j4")
+
+[node name="Post1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+material_override = ExtResource("1_x274j")
+mesh = SubResource("CylinderMesh_ee1l4")
+
+[node name="Post2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.45, 0)
+material_override = ExtResource("1_x274j")
+mesh = SubResource("CylinderMesh_gnqnh")
+
+[node name="RailTop" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0.88, 0)
+material_override = ExtResource("1_x274j")
+mesh = SubResource("CylinderMesh_i6hgs")
+
+[node name="RailMid" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0.48, 0)
+material_override = ExtResource("2_i546f")
+mesh = SubResource("CylinderMesh_nrs51")

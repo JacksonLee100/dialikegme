@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://art/shaders/emissive_pulse.gdshader" id="1_0f41e"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_0f41e")
+shader_parameter/base_color = null
+shader_parameter/glow_color = null
+shader_parameter/energy = 7.0
+shader_parameter/pulse_speed = null
+shader_parameter/pulse_amount = 0.05
+shader_parameter/flicker = null

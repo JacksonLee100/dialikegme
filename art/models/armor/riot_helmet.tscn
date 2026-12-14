@@ -1,0 +1,51 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Material" path="res://art/materials/worn_steel.tres" id="1_44xo7"]
+[ext_resource type="Material" path="res://art/materials/dark_glass.tres" id="2_sj6ru"]
+[ext_resource type="Material" path="res://art/materials/dark_alloy.tres" id="3_eus4u"]
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="4_prenq"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_b7ahg"]
+radius = 0.245
+height = 0.49
+radial_segments = 16
+rings = 8
+
+[sub_resource type="BoxMesh" id="BoxMesh_r85d3"]
+size = Vector3(0.27, 0.09, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m30mf"]
+size = Vector3(0.15, 0.08, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_72w8j"]
+size = Vector3(0.08, 0.04, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_b1w1b"]
+size = Vector3(0.36, 0.08, 0.14)
+
+[node name="RiotHelmet" type="Node3D"]
+
+[node name="Shell" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.92, 0, 0, 0, 1.08, 0, 1.72, 0)
+material_override = ExtResource("1_44xo7")
+mesh = SubResource("SphereMesh_b7ahg")
+
+[node name="Visor" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.67, -0.235)
+material_override = ExtResource("2_sj6ru")
+mesh = SubResource("BoxMesh_r85d3")
+
+[node name="Grille" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.57, -0.21)
+material_override = ExtResource("3_eus4u")
+mesh = SubResource("BoxMesh_m30mf")
+
+[node name="TopPlate" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.94, 0)
+material_override = ExtResource("4_prenq")
+mesh = SubResource("BoxMesh_72w8j")
+
+[node name="NeckGuard" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.58, 0.14)
+material_override = ExtResource("4_prenq")
+mesh = SubResource("BoxMesh_b1w1b")

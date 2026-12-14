@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_tpr3o"]
+
+[resource]
+script = ExtResource("1_tpr3o")
+id = &"p_leadlined"
+name_text = "铅衬的"
+stat_text = "辐射抗性 +{0}%"
+stat = 12
+min_val = 8
+max_val = 30
+allowed_slots = 510

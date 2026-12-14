@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemBaseResource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_f0vsj"]
+[ext_resource type="PackedScene" path="res://art/models/weapons/scrap_rifle.tscn" id="2_a1yxj"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_swpc5"]
+
+[resource]
+script = ExtResource("3_swpc5")
+id = &"scrap_rifle"
+item_name = "改装栓动步枪"
+grid_size = Vector2i(2, 4)
+quality_level = 5
+damage_range = Vector2i(12, 26)
+drop_weight = 7
+weapon_class = 2
+attack_speed = 0.85
+attack_range = 13.0
+projectile_speed = 48.0
+projectile_color = Color(1, 0.55, 0.15, 1)
+traits = PackedStringArray("PIERCE", "HEAVY_KNOCKBACK")
+model_scene = ExtResource("2_a1yxj")

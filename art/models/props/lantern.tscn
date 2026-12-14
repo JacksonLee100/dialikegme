@@ -1,0 +1,50 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="1_dl02w"]
+[ext_resource type="Material" path="res://art/materials/lamp_warm.tres" id="2_lxcwp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_m5btx"]
+size = Vector3(0.04, 0.04, 0.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kv3j6"]
+size = Vector3(0.02, 0.12, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1peba"]
+size = Vector3(0.14, 0.22, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_111jr"]
+size = Vector3(0.1, 0.16, 0.1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3qsb3"]
+top_radius = 0.02
+bottom_radius = 0.1
+height = 0.06
+radial_segments = 14
+rings = 1
+
+[node name="Lantern" type="Node3D"]
+
+[node name="Bracket" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.22)
+material_override = ExtResource("1_dl02w")
+mesh = SubResource("BoxMesh_m5btx")
+
+[node name="Hook" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, -0.43)
+material_override = ExtResource("1_dl02w")
+mesh = SubResource("BoxMesh_kv3j6")
+
+[node name="Cage" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, -0.43)
+material_override = ExtResource("1_dl02w")
+mesh = SubResource("BoxMesh_1peba")
+
+[node name="Glass" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, -0.43)
+material_override = ExtResource("2_lxcwp")
+mesh = SubResource("BoxMesh_111jr")
+
+[node name="Roof" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, -0.43)
+material_override = ExtResource("1_dl02w")
+mesh = SubResource("CylinderMesh_3qsb3")

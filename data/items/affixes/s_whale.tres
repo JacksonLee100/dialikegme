@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_0t7es"]
+
+[resource]
+script = ExtResource("1_0t7es")
+id = &"s_whale"
+affix_type = 1
+name_text = "巨鲸之命"
+stat_text = "+{0} 最大生命"
+stat = 4
+min_val = 10
+max_val = 60
+allowed_slots = 510

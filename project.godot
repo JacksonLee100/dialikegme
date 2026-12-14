@@ -1,0 +1,58 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="DiaDemo - 废土刷宝"
+config/description="类暗黑2 俯视角刷宝 ARPG 原型：NavigationAgent3D 寻路 + Resource 数据驱动词缀掉落"
+run/main_scene="res://world/main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+InputBindings="*res://autoload/input_bindings.gd"
+EventBus="*res://autoload/event_bus.gd"
+LootGenerator="*res://autoload/loot_generator.gd"
+ItemIcons="*res://autoload/item_icons.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+theme/custom_font="res://data/ui/ui_font.tres"
+
+[layer_names]
+
+3d_physics/layer_1="Ground"
+3d_navigation/layer_1="Walkable"
+3d_physics/layer_2="Enemy"
+3d_physics/layer_3="Loot"
+3d_physics/layer_4="Player"
+3d_physics/layer_5="Obstacle"
+3d_physics/layer_6="Hitbox"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_enwg8"]
+
+[resource]
+script = ExtResource("1_enwg8")
+id = &"s_haste"
+affix_type = 1
+name_text = "疾风之速"
+stat_text = "+{0}% 攻击速度"
+stat = 11
+min_val = 10
+max_val = 30
+allowed_slots = 17

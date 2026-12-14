@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="UniqueItemResource" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_xqwgb"]
+[ext_resource type="PackedScene" path="res://art/models/trinkets/tactical_chip.tscn" id="2_ny7c7"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_bxaou"]
+[ext_resource type="Script" path="res://resources/unique_item_resource.gd" id="4_p48dw"]
+
+[sub_resource type="Resource" id="Resource_0l7vt"]
+script = ExtResource("3_bxaou")
+id = &"tactical_chip"
+item_name = "战术芯片"
+slot = 8
+quality_level = 2
+drop_weight = 6
+traits = PackedStringArray()
+model_scene = ExtResource("2_ny7c7")
+
+[sub_resource type="Resource" id="Resource_owhce"]
+script = ExtResource("1_xqwgb")
+stat = 3
+value = 20
+
+[sub_resource type="Resource" id="Resource_j3xy8"]
+script = ExtResource("1_xqwgb")
+stat = 12
+value = 25
+
+[sub_resource type="Resource" id="Resource_m32ar"]
+script = ExtResource("1_xqwgb")
+stat = 4
+value = 40
+
+[sub_resource type="Resource" id="Resource_8slqk"]
+script = ExtResource("1_xqwgb")
+stat = 13
+value = 6
+
+[resource]
+script = ExtResource("4_p48dw")
+id = &"u_chernobyl_heart"
+unique_name = "切尔诺之心"
+base = SubResource("Resource_0l7vt")
+required_level = 2
+fixed_stats = Array[ExtResource("1_xqwgb")]([SubResource("Resource_owhce"), SubResource("Resource_j3xy8"), SubResource("Resource_m32ar"), SubResource("Resource_8slqk")])
+special_tags = PackedStringArray("ON_HIT_EMP_NOVA")
+flavor_text = "它仍在跳动，在铅盒里也一样。"

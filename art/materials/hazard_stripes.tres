@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://art/shaders/hazard_stripes.gdshader" id="1_1dxrj"]
+[ext_resource type="Texture2D" path="res://art/textures/grunge_noise.tres" id="2_xh7gq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1dxrj")
+shader_parameter/stripe_a = null
+shader_parameter/stripe_b = null
+shader_parameter/rust_color = null
+shader_parameter/stripe_width = null
+shader_parameter/wear = null
+shader_parameter/noise_tex = ExtResource("2_xh7gq")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_brofu"]
+
+[resource]
+script = ExtResource("1_brofu")
+id = &"p_plated"
+name_text = "装甲的"
+stat_text = "+{0}% 护甲强化"
+stat = 7
+min_val = 15
+max_val = 60
+allowed_slots = 126

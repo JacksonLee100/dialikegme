@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="UniqueItemResource" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_axiij"]
+[ext_resource type="PackedScene" path="res://art/models/armor/boots.tscn" id="2_7fdkq"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_2mouh"]
+[ext_resource type="Script" path="res://resources/unique_item_resource.gd" id="4_vfpaj"]
+
+[sub_resource type="Resource" id="Resource_lewrb"]
+script = ExtResource("3_2mouh")
+id = &"combat_boots"
+item_name = "军靴"
+slot = 5
+grid_size = Vector2i(2, 2)
+armor_range = Vector2i(2, 6)
+drop_weight = 9
+traits = PackedStringArray()
+model_scene = ExtResource("2_7fdkq")
+
+[sub_resource type="Resource" id="Resource_qos5c"]
+script = ExtResource("1_axiij")
+stat = 16
+value = 30
+
+[sub_resource type="Resource" id="Resource_3ta7r"]
+script = ExtResource("1_axiij")
+stat = 15
+value = 40
+
+[sub_resource type="Resource" id="Resource_gkbe0"]
+script = ExtResource("1_axiij")
+stat = 1
+value = 10
+
+[sub_resource type="Resource" id="Resource_wifoe"]
+script = ExtResource("1_axiij")
+stat = 6
+value = 15
+
+[resource]
+script = ExtResource("4_vfpaj")
+id = &"u_rat_lord_boots"
+unique_name = "鼠王的逃亡之靴"
+base = SubResource("Resource_lewrb")
+fixed_stats = Array[ExtResource("1_axiij")]([SubResource("Resource_qos5c"), SubResource("Resource_3ta7r"), SubResource("Resource_gkbe0"), SubResource("Resource_wifoe")])
+special_tags = PackedStringArray("SCAVENGER_SENSE")
+flavor_text = "跑得快的人，才能捡到最多的东西。"

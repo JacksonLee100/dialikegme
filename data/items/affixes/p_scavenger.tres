@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AffixResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/affix_resource.gd" id="1_5jglg"]
+
+[resource]
+script = ExtResource("1_5jglg")
+id = &"p_scavenger"
+name_text = "拾荒者的"
+stat_text = "+{0}% 获得魔法装备几率"
+stat = 15
+min_val = 5
+max_val = 25
+required_level = 2
+allowed_slots = 436
+weight = 6

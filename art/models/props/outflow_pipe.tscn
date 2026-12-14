@@ -1,0 +1,50 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Material" path="res://art/materials/heavy_rust.tres" id="1_g2s63"]
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="2_tka3g"]
+[ext_resource type="Material" path="res://art/materials/acid_glow.tres" id="3_5830b"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6511l"]
+top_radius = 0.35
+bottom_radius = 0.35
+height = 1.0
+radial_segments = 14
+rings = 1
+
+[sub_resource type="TorusMesh" id="TorusMesh_mqiol"]
+inner_radius = 0.33
+outer_radius = 0.42
+rings = 16
+ring_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hghei"]
+top_radius = 0.3
+bottom_radius = 0.3
+height = 0.02
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_mhv13"]
+size = Vector3(0.25, 0.6, 0.05)
+
+[node name="OutflowPipe" type="Node3D"]
+
+[node name="Pipe" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.6, 0)
+material_override = ExtResource("1_g2s63")
+mesh = SubResource("CylinderMesh_6511l")
+
+[node name="Flange" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.6, -0.5)
+material_override = ExtResource("2_tka3g")
+mesh = SubResource("TorusMesh_mqiol")
+
+[node name="Sludge" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.6, -0.49)
+material_override = ExtResource("3_5830b")
+mesh = SubResource("CylinderMesh_hghei")
+
+[node name="Stream" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.56)
+material_override = ExtResource("3_5830b")
+mesh = SubResource("BoxMesh_mhv13")

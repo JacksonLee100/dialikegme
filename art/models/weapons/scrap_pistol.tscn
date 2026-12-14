@@ -1,0 +1,63 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Material" path="res://art/materials/wood_stock.tres" id="1_0jrh6"]
+[ext_resource type="Material" path="res://art/materials/rust_metal.tres" id="2_4nb4f"]
+[ext_resource type="Material" path="res://art/materials/dark_alloy.tres" id="3_smxfe"]
+[ext_resource type="Material" path="res://art/materials/copper.tres" id="4_gdb62"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_w3hbd"]
+size = Vector3(0.045, 0.13, 0.055)
+
+[sub_resource type="BoxMesh" id="BoxMesh_r3tg0"]
+size = Vector3(0.05, 0.065, 0.23)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jjbwq"]
+top_radius = 0.016
+bottom_radius = 0.016
+height = 0.2
+radial_segments = 14
+rings = 1
+
+[sub_resource type="TorusMesh" id="TorusMesh_1ohqo"]
+inner_radius = 0.022
+outer_radius = 0.03
+rings = 16
+ring_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cf3cw"]
+top_radius = 0.014
+bottom_radius = 0.014
+height = 0.07
+radial_segments = 14
+rings = 1
+
+[node name="ScrapPistol" type="Node3D"]
+
+[node name="Grip" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, -0.06, 0.03)
+material_override = ExtResource("1_0jrh6")
+mesh = SubResource("BoxMesh_w3hbd")
+
+[node name="Frame" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -0.06)
+material_override = ExtResource("2_4nb4f")
+mesh = SubResource("BoxMesh_r3tg0")
+
+[node name="Barrel" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.035, -0.26)
+material_override = ExtResource("3_smxfe")
+mesh = SubResource("CylinderMesh_jjbwq")
+
+[node name="TriggerGuard" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, -0.025, -0.03)
+material_override = ExtResource("2_4nb4f")
+mesh = SubResource("TorusMesh_1ohqo")
+
+[node name="Capacitor" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.03, 0.03, -0.05)
+material_override = ExtResource("4_gdb62")
+mesh = SubResource("CylinderMesh_cf3cw")
+
+[node name="Muzzle" type="Marker3D" parent="."]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.035, -0.37)

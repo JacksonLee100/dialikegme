@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Material" path="res://art/materials/brass.tres" id="1_vpun3"]
+[ext_resource type="Material" path="res://art/materials/acid_glow.tres" id="2_3dat0"]
+[ext_resource type="Material" path="res://art/materials/dark_alloy.tres" id="3_xo13o"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_8tkig"]
+inner_radius = 0.08
+outer_radius = 0.11
+rings = 16
+ring_segments = 8
+
+[sub_resource type="SphereMesh" id="SphereMesh_frfn5"]
+radius = 0.04
+height = 0.08
+radial_segments = 16
+rings = 8
+
+[sub_resource type="BoxMesh" id="BoxMesh_r5idp"]
+size = Vector3(0.06, 0.02, 0.06)
+
+[node name="RadRing" type="Node3D"]
+
+[node name="Band" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+material_override = ExtResource("1_vpun3")
+mesh = SubResource("TorusMesh_8tkig")
+
+[node name="Gem" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.1)
+material_override = ExtResource("2_3dat0")
+mesh = SubResource("SphereMesh_frfn5")
+
+[node name="Setting" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -0.1)
+material_override = ExtResource("3_xo13o")
+mesh = SubResource("BoxMesh_r5idp")

@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="UniqueItemResource" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://resources/rolled_affix.gd" id="1_20jyg"]
+[ext_resource type="PackedScene" path="res://art/models/weapons/thermite_wrench.tscn" id="2_yv041"]
+[ext_resource type="Script" path="res://resources/item_base_resource.gd" id="3_n7c3o"]
+[ext_resource type="Script" path="res://resources/unique_item_resource.gd" id="4_uf3pj"]
+
+[sub_resource type="Resource" id="Resource_r0bu1"]
+script = ExtResource("3_n7c3o")
+id = &"thermite_wrench"
+item_name = "铝热喷火管钳"
+grid_size = Vector2i(1, 3)
+quality_level = 3
+damage_range = Vector2i(7, 15)
+drop_weight = 9
+weapon_class = 1
+attack_speed = 1.25
+attack_range = 2.0
+traits = PackedStringArray("THERMITE_BURN")
+model_scene = ExtResource("2_yv041")
+
+[sub_resource type="Resource" id="Resource_pgthx"]
+script = ExtResource("1_20jyg")
+stat = 9
+value = 150
+
+[sub_resource type="Resource" id="Resource_7rakj"]
+script = ExtResource("1_20jyg")
+stat = 8
+value = 8
+
+[sub_resource type="Resource" id="Resource_eq8s2"]
+script = ExtResource("1_20jyg")
+stat = 14
+value = 6
+
+[sub_resource type="Resource" id="Resource_uputd"]
+script = ExtResource("1_20jyg")
+stat = 11
+value = 20
+
+[resource]
+script = ExtResource("4_uf3pj")
+id = &"u_sewer_king_fang"
+unique_name = "下水道之王的獠牙"
+base = SubResource("Resource_r0bu1")
+required_level = 3
+fixed_stats = Array[ExtResource("1_20jyg")]([SubResource("Resource_pgthx"), SubResource("Resource_7rakj"), SubResource("Resource_eq8s2"), SubResource("Resource_uputd")])
+special_tags = PackedStringArray("BLEED_ON_CRIT")
+flavor_text = "王冠早已锈蚀，獠牙依旧滚烫。"

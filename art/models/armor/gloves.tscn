@@ -1,0 +1,79 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Material" path="res://art/materials/leather_brown.tres" id="1_oamv1"]
+[ext_resource type="Material" path="res://art/materials/worn_steel.tres" id="2_j67h3"]
+[ext_resource type="Material" path="res://art/materials/webbing_olive.tres" id="3_rxdmp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_n7267"]
+size = Vector3(0.1, 0.04, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0hm3q"]
+size = Vector3(0.09, 0.03, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sctr3"]
+size = Vector3(0.09, 0.02, 0.03)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_x43nc"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.06
+radial_segments = 14
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_p1174"]
+size = Vector3(0.1, 0.04, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_11vdt"]
+size = Vector3(0.09, 0.03, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_fe3ah"]
+size = Vector3(0.09, 0.02, 0.03)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_efa2g"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.06
+radial_segments = 14
+rings = 1
+
+[node name="TacticalGloves" type="Node3D"]
+
+[node name="Palm-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.02, 0)
+material_override = ExtResource("1_oamv1")
+mesh = SubResource("BoxMesh_n7267")
+
+[node name="Fingers-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.02, -0.1)
+material_override = ExtResource("1_oamv1")
+mesh = SubResource("BoxMesh_0hm3q")
+
+[node name="Knuckle-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.045, -0.05)
+material_override = ExtResource("2_j67h3")
+mesh = SubResource("BoxMesh_sctr3")
+
+[node name="Cuff-1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.09, 0.03, 0.09)
+material_override = ExtResource("3_rxdmp")
+mesh = SubResource("CylinderMesh_x43nc")
+
+[node name="Palm1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.02, 0)
+material_override = ExtResource("1_oamv1")
+mesh = SubResource("BoxMesh_p1174")
+
+[node name="Fingers1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.02, -0.1)
+material_override = ExtResource("1_oamv1")
+mesh = SubResource("BoxMesh_11vdt")
+
+[node name="Knuckle1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.045, -0.05)
+material_override = ExtResource("2_j67h3")
+mesh = SubResource("BoxMesh_fe3ah")
+
+[node name="Cuff1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.09, 0.03, 0.09)
+material_override = ExtResource("3_rxdmp")
+mesh = SubResource("CylinderMesh_efa2g")

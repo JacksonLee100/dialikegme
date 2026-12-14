@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://entities/enemy/enemy.tscn" id="1_enemy"]
+[ext_resource type="Resource" path="res://data/stats/mech_stats.tres" id="2_stats"]
+[ext_resource type="PackedScene" path="res://art/models/enemies/scavenger_mech.tscn" id="3_model"]
+
+[node name="ScavengerMech" instance=ExtResource("1_enemy")]
+stats = ExtResource("2_stats")
+model_scene = ExtResource("3_model")
+display_name = "清道夫-IV型"
+body_radius = 0.85
+body_height = 2.6
+is_champion = true
+is_boss = true
+bonus_drop_rolls = 4
+detection_radius = 14.0
+lose_interest_radius = 30.0
